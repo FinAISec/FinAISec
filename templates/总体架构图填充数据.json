@@ -1,0 +1,68 @@
+{
+  "document": {
+    "title": "关于本单位人工智能治理总体架构及后续工作计划的汇报",
+    "status": "征求意见稿",
+    "version": "v0.1",
+    "date": "待填写"
+  },
+  "vision": {
+    "text": "人工智能治理有效，AI应用安全可信并持续赋能增效",
+    "status": "建议建设"
+  },
+  "governance_mechanism": {
+    "decision_layer": {
+      "committee": "待确定",
+      "risk_management": "待确定",
+      "major_matters": "待确定",
+      "status": "待核实"
+    },
+    "management_layer": {
+      "leading_department": "待确定",
+      "policy_standards": "待确定",
+      "asset_ledger": "待确定",
+      "classification": "待确定",
+      "status": "待核实"
+    },
+    "execution_layer": {
+      "business": "待确定",
+      "technology": "待确定",
+      "data": "待确定",
+      "compliance_risk_security": "待确定",
+      "status": "待核实"
+    }
+  },
+  "governance_domains": [
+    {"name": "战略与组织", "status": "待核实", "current": "待填写", "next_action": "待填写"},
+    {"name": "数据治理", "status": "待核实", "current": "待填写", "next_action": "待填写"},
+    {"name": "模型治理", "status": "待核实", "current": "待填写", "next_action": "待填写"},
+    {"name": "应用治理", "status": "待核实", "current": "待填写", "next_action": "待填写"},
+    {"name": "风险与安全", "status": "待核实", "current": "待填写", "next_action": "待填写"},
+    {"name": "隐私与合规", "status": "待核实", "current": "待填写", "next_action": "待填写"},
+    {"name": "供应链管理", "status": "待核实", "current": "待填写", "next_action": "待填写"},
+    {"name": "伦理、透明度与运营", "status": "待核实", "current": "待填写", "next_action": "待填写"}
+  ],
+  "lifecycle_gates": [
+    {"name": "事前准入", "controls": ["评审", "数据和模型准入", "供应商检查", "静态扫描", "资产登记"]},
+    {"name": "事中运行", "controls": ["运行时检测", "人工审批", "权限校验", "内容审查", "审计", "限流熔断"]},
+    {"name": "事后处置", "controls": ["事件研判", "紧急停用", "模型退出", "人工替代", "取证", "复盘"]},
+    {"name": "第三方验证", "controls": ["独立检测", "红队测试", "专项评估", "周期性复核"]}
+  ],
+  "shared_capabilities": [
+    {"name": "身份与权限", "status": "待核实"},
+    {"name": "数据与内容", "status": "待核实"},
+    {"name": "模型调用防护", "status": "待核实"},
+    {"name": "人工审批机制", "status": "待核实"},
+    {"name": "供应链与工具管理", "status": "待核实"},
+    {"name": "持续监测与审计", "status": "待核实"},
+    {"name": "停用安全管理", "status": "待核实"}
+  ],
+  "scenarios": [],
+  "lifecycle": {
+    "stages": ["需求分析", "数据准备", "训练开发", "部署运行", "维护迭代", "评估退出"],
+    "introduction_controls": ["评审", "准入", "台账"],
+    "operation_controls": ["复核", "监测", "审计"],
+    "exit_controls": ["停用", "替代", "复盘"]
+  },
+  "safeguards": ["人才与能力建设", "安全意识文化", "技术自主可控", "演练与有效性验证", "外部生态与合作", "标准跟踪与经验沉淀"]
+}
+
