@@ -1,5 +1,11 @@
-FinAISec AI 治理总体架构共创包
+FinAISec 金融 AI 安全与 AI 治理共创合集
 
 Copyright 2026 FinAISec contributors.
 
-This project contains AI-assisted draft materials reviewed and released by the project maintainer.
+本合集包含 AI 辅助起草、经项目维护者审阅后发布的治理设计材料与技术模板。
+
+当前收录项目：
+
+- ai-governance-architecture-kit —— AI 治理总体架构共创包
+
+使用或改编本项目内容时，请保留本文件中的合集名称与项目署名。
